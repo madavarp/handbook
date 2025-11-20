@@ -1,38 +1,52 @@
 # 💻 GVSU x GRPS Hackathon Handbook
 
 ## Table of Contents
-1. [Safety](#️-safety)
-   1. [Power Supply](#power-supply)  
-2. [Commands To Know](#commands-to-know)  
-3. [General Terms](#general-terms)  
-4. [Creating a Virtual Environment](#create-virtual-environment)  
-5. [Raspberry Pi Pinout](#raspberry-pi-pinout)  
-6. [Misc. Diagrams](#misc-diagrams)  
-   1. [Breadboard Diagram](#breadboard-diagram)
-   2. [Button Diagram](#button-diagram)
-   3. [LEDs](#leds)
-   4. [PWM Diagram](#pwm-diagram)
-   5. [Motion Sensors](#motion-sensors)  
-7. [Hats in IoT Systems](#hats-in-iot-systems)
-   1. [Touch-Sense (MPR121) HAT](#touch-sense-mpr121-hat)
-   2. [Sense Hat](#sensehat)
-   3. [Servo Diagram](#servo-diagram)
-   4. [GPIO - Buttons, LEDs, Servo, Buzzers](#gpio---buttons-leds-servo-buzzers)
-8. [Neopixels](#neopixels)
-   1. [Using Pi5Neo in a Virtual Environment](#using-pi5neo-in-a-virtual-environment)
-9. [I2C OLED](#i2c-oled)
-   1. [Scrolling Test Example for I2C OLED](#scrolling-test-example-for-i2c-oled)
-   2. [Putting Images on Device for I2C OLED](#putting-images-on-device-for-i2c-oled)
-10. [Audio and Microphone Setup](#audio-and-microphone-setup)
-    1.  [Enable SPI on Raspberry Pi](#enable-spi-on-raspberry-pi)  
-11. [IoT Foundational Concepts](#iot-foundational-concepts)  
-    1.  [Time Blurb About Time Library](#time-blurb-about-time-library)
-    2.  [Resistors](#resistors)
-    3.  [Transistors](#transistors) 
-12. [How to Automatically Run Scripts When Your Computer Starts](#how-to-automatically-run-scripts-when-your-computer-starts)
-13. [RFID – Using the RC522 Reader on Raspberry Pi 5](#-rfid--using-the-rc522-reader-on-raspberry-pi-5)
-    1.  [Hardware Setup](#hardware-setup-do-this-before-installing-software)
-    2.  [RC522 → Raspberry Pi 5 Wiring](#-rc522--raspberry-pi-5-wiring)
-    3.  [Installing the RFID Library (Required)](#-installing-the-rfid-library-required)
-    4.  [Testing the Reader](#testing-the-reader)
-14. [I²C Communication in IoT Systems](#ic-communication-in-iot-systems)
+
+1. **[Safety](./1-safety.md)**  
+   - [Power Supply](./1-safety.md#power-supply)
+
+2. **[Commands To Know](./2-commands_to_know.md)**
+
+3. **[General Terms](./3-general-terms.md)**
+
+4. **[Creating a Virtual Environment](./4-create-virtual-eniv.md)**
+
+5. **[Raspberry Pi Pinout](./5-raspberry-pi-pinout.md)**
+
+6. **[Misc. Diagrams](./6-misc-diagrams.md)**  
+   - [Breadboard Diagram](./6-misc-diagrams.md#breadboard-diagram)  
+   - [Button Diagram](./6-misc-diagrams.md#button-diagram)  
+   - [LEDs](./6-misc-diagrams.md#leds)  
+   - [PWM Diagram](./6-misc-diagrams.md#pwm-diagram)  
+   - [Motion Sensors](./6-misc-diagrams.md#motion-sensors)
+
+7. **[Hats in IoT Systems](./7-hats-iot.md)**  
+   - [Touch-Sense (MPR121) HAT](./7-hats-iot.md#touch-sense-mpr121-hat)  
+   - [Sense Hat](./7-hats-iot.md#sensehat)  
+   - [Servo Diagram](./7-hats-iot.md#servo-diagram)  
+   - [GPIO – Buttons, LEDs, Servo, Buzzers](./7-hats-iot.md#gpio---buttons-leds-servo-buzzers)
+
+8. **[Neopixels](./8-neopixels.md)**  
+   - [Using Pi5Neo in a Virtual Environment](./8-neopixels.md#using-pi5neo-in-a-virtual-environment)
+
+9. **[I2C OLED](./9-i2c-oled.md)**  
+   - [Scrolling Test Example for I2C OLED](./9-i2c-oled.md#scrolling-test-example-for-i2c-oled)  
+   - [Putting Images on Device for I2C OLED](./9-i2c-oled.md#putting-images-on-device-for-i2c-oled)
+
+10. **[Audio and Microphone Setup](./10-audio-microphone-setup.md)**  
+    - [Enable SPI on Raspberry Pi](./10-audio-microphone-setup.md#enable-spi-on-raspberry-pi)
+
+11. **[IoT Foundational Concepts](./11-iot-foundational-concepts.md)**  
+    - [Time Blurb About Time Library](./11-iot-foundational-concepts.md#time-blurb-about-time-library)  
+    - [Resistors](./11-iot-foundational-concepts.md#resistors)  
+    - [Transistors](./11-iot-foundational-concepts.md#transistors)
+
+12. **[How to Automatically Run Scripts When Your Computer Starts](./12-run-scripts-automatically.md)**
+
+13. **[RFID – Using the RC522 Reader on Raspberry Pi 5](./13-rfid.md)**  
+    - [Hardware Setup](./13-rfid.md#hardware-setup-do-this-before-installing-software)  
+    - [RC522 → Raspberry Pi 5 Wiring](./13-rfid.md#rc522--raspberry-pi-5-wiring)  
+    - [Installing the RFID Library (Required)](./13-rfid.md#installing-the-rfid-library-required)  
+    - [Testing the Reader](./13-rfid.md#testing-the-reader)
+
+14. **[I²C Communication in IoT Systems](./14-i2c-iot.md)**

@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. **[Safety](./1-safety.md)**  
+1. **[Safety](docs/1-safety.md)**  
    - [Power Supply](./1-safety.md#power-supply)
 
 2. **[Commands To Know](./2-commands_to_know.md)**
